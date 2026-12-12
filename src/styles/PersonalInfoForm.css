@@ -1,0 +1,4 @@
+/* Layout for the personal information fields. */
+.personal-form .field-wide textarea {
+  min-height: 85px;
+}

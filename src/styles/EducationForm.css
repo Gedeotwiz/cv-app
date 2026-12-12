@@ -1,0 +1,4 @@
+/* Education entries are grouped as individual cards in the shared editor. */
+.education-form > .form-save {
+  margin-top: 2px;
+}
