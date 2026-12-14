@@ -1,0 +1,4 @@
+/* Experience cards use a little extra spacing for the responsibilities field. */
+.experience-form .item-form {
+  margin-bottom: 13px;
+}
